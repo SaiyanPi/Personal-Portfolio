@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
+import { Navbar } from './navbar/navbar';
 
 @Component({
   selector: 'me-root',
-  imports: [],
+  imports: [Navbar],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

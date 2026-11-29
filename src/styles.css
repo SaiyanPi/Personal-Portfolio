@@ -1,1 +1,44 @@
 /* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.css';
+@import '@fortawesome/fontawesome-free/css/all.css';
+
+/* =========================
+   Global Design Tokens
+========================= */
+
+:root {
+  /* Backgrounds */
+  --color-background: #FAFAF9;
+  --color-surface: #F1F1EF;
+
+  /* Typography */
+  --color-text-primary: #171717;
+  --color-text-secondary: #737373;
+
+  /* Accent */
+  --color-accent: #2563EB;
+
+  /* Borders */
+  --color-border: #E5E5E5;
+
+  /* Shadow */
+  --color-shadow: #0000001A;
+
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+}
+
+/* =========================
+   Global Styles
+========================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-primary);
+}
