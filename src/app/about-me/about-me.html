@@ -1,0 +1,71 @@
+<section class="about-section" id="about">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+      <span class="section-subtitle">Get to know me</span>
+      <h2>About <span>Me</span></h2>
+      <p>A little more about my journey as a developer.</p>
+    </div>
+
+    <div class="row align-items-center">
+
+      <!-- About Image -->
+      <div class="col-lg-5 about-image-container">
+        <div class="about-image-wrapper">
+          <img
+            [src]="aboutContent.image"
+            [alt]="aboutContent.name"
+            class="about-image"
+          />
+        </div>
+      </div>
+
+      <!-- About Content -->
+      <div class="col-lg-7 about-content">
+
+        <h3>{{ aboutContent.heading }}</h3>
+
+        <p class="about-description">
+          {{ aboutContent.description }}
+        </p>
+
+        <p class="about-description">
+          {{ aboutContent.journey }}
+        </p>
+
+        <p class="about-description">
+          {{ aboutContent.philosophy }}
+        </p>
+
+        <!-- Personal Details -->
+        <div class="about-details">
+
+          @for (detail of aboutContent.details; track detail.label) {
+            <div class="detail-item">
+              <span class="detail-label">{{ detail.label }}</span>
+              <span class="detail-value">{{ detail.value }}</span>
+            </div>
+          }
+
+        </div>
+
+        <!-- Action -->
+        <div class="about-actions">
+          <a
+            [href]="aboutContent.resumeUrl"
+            class="btn btn-primary-custom"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Download Resume
+            <span class="arrow">&darr;</span>
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

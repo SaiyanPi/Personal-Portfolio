@@ -1,0 +1,170 @@
+<section class="contact-section" id="contact">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+      <span class="section-subtitle">Get In Touch</span>
+      <h2>Contact <span>Me</span></h2>
+      <p>Have a project in mind or an opportunity to discuss? I'd love to hear from you.</p>
+    </div>
+
+    <div class="row g-5">
+
+      <!-- Contact Information -->
+      <div class="col-lg-5">
+
+        <div class="contact-info">
+
+          <h3>Let's work together</h3>
+
+          <p class="contact-description">
+            I'm always open to discussing new opportunities,
+            interesting projects, and ways to collaborate.
+            Feel free to reach out!
+          </p>
+
+          <!-- Contact Details -->
+          <div class="contact-details">
+
+            @for (item of contactInfo; track item.label) {
+              <div class="contact-item">
+
+                <div class="contact-icon">
+                  <i [class]="item.icon"></i>
+                </div>
+
+                <div class="contact-item-content">
+                  <span class="contact-label">{{ item.label }}</span>
+
+                  @if (item.link) {
+                    <a [href]="item.link" target="_blank" rel="noopener noreferrer">
+                      {{ item.value }}
+                    </a>
+                  } @else {
+                    <span class="contact-value">{{ item.value }}</span>
+                  }
+
+                </div>
+
+              </div>
+            }
+
+          </div>
+
+          <!-- Social Links -->
+          <div class="social-section">
+
+            <h4>Connect with me</h4>
+
+            <div class="social-links">
+
+              @for (social of socialLinks; track social.name) {
+                <a
+                  [href]="social.url"
+                  [attr.aria-label]="social.name"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-link"
+                >
+                  <i [class]="social.icon"></i>
+                </a>
+              }
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-7">
+
+        <div class="contact-form-wrapper">
+
+          <h3>Send me a message</h3>
+
+          <form (submit)="onSubmit($event)">
+
+            <div class="row g-3">
+
+              <!-- Name -->
+              <div class="col-md-6">
+                <label for="name" class="form-label">Your Name</label>
+
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="col-md-6">
+                <label for="email" class="form-label">Your Email</label>
+
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <!-- Subject -->
+              <div class="col-12">
+                <label for="subject" class="form-label">Subject</label>
+
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  class="form-control"
+                  placeholder="What is this regarding?"
+                  required
+                />
+              </div>
+
+              <!-- Message -->
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-control"
+                  rows="5"
+                  placeholder="Write your message here..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Submit -->
+              <div class="col-12">
+                <button
+                  type="submit"
+                  class="btn btn-primary-custom"
+                >
+                  Send Message
+                  <span class="arrow">&rarr;</span>
+                </button>
+              </div>
+
+            </div>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

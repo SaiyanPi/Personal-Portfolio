@@ -1,0 +1,131 @@
+<section class="projects-section" id="projects">
+  <div class="container">
+
+    <!-- Section Heading -->
+    <div class="section-heading">
+      <span class="section-subtitle">My Work</span>
+
+      <h2>Featured <span>Projects</span></h2>
+
+      <p>
+        Some of the applications I've designed and developed
+        throughout my software development journey.
+      </p>
+    </div>
+
+    <!-- Project Cards -->
+    <div class="row g-4">
+
+      @for (project of projects; track project.title) {
+        <div class="col-lg-6">
+
+          <article class="project-card">
+
+            <!-- Project Header -->
+            <div class="project-header">
+
+              <div class="project-icon">
+                <i [class]="project.icon"></i>
+              </div>
+
+              @if (project.featured) {
+                <span class="featured-badge">
+                  Featured Project
+                </span>
+              }
+
+            </div>
+
+            <!-- Project Information -->
+            <div class="project-content">
+
+              <h3>{{ project.title }}</h3>
+
+              <p class="project-description">
+                {{ project.description }}
+              </p>
+
+              <!-- Technologies -->
+              <div class="project-technologies">
+
+                @for (tech of project.technologies; track tech) {
+                  <span class="tech-badge">
+                    {{ tech }}
+                  </span>
+                }
+
+              </div>
+
+              <!-- Key Features -->
+              <div class="project-features">
+
+                <h4>Key Features</h4>
+
+                <ul>
+                  @for (feature of project.features; track feature) {
+                    <li>
+                      <i class="fa-solid fa-check"></i>
+                      {{ feature }}
+                    </li>
+                  }
+                </ul>
+
+              </div>
+
+            </div>
+
+            <!-- Project Links -->
+            <div class="project-footer">
+
+              <a
+                [href]="project.githubUrl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <i class="fa-brands fa-github"></i>
+                View Source Code
+                <span>&rarr;</span>
+              </a>
+
+              @if (project.demoUrl) {
+                <a
+                  [href]="project.demoUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="project-demo-link"
+                >
+                  Live Demo
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              }
+
+            </div>
+
+          </article>
+
+        </div>
+      }
+
+    </div>
+
+    <!-- GitHub Link -->
+    <div class="projects-footer">
+
+      <p>Want to explore more of my work?</p>
+
+      <a
+        [href]="githubProfile"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-outline-custom"
+      >
+        <i class="fa-brands fa-github"></i>
+        Explore My GitHub
+        <span class="arrow">&rarr;</span>
+      </a>
+
+    </div>
+
+  </div>
+</section>
