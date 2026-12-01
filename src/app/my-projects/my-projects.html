@@ -5,7 +5,7 @@
     <div class="section-heading">
       <span class="section-subtitle">My Work</span>
 
-      <h2>Featured <span>Projects</span></h2>
+      <h2><span>Project</span> Showcase</h2>
 
       <p>
         Some of the applications I've designed and developed
@@ -21,6 +21,29 @@
 
           <article class="project-card">
 
+            <!-- Screenshot Gallery -->
+            @if (project.screenshots.length > 0) {
+              <div class="project-gallery">
+
+                @for (screenshot of project.screenshots; track screenshot.src) {
+                  <a
+                    [href]="screenshot.src"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="screenshot-item"
+                    [attr.aria-label]="'View ' + screenshot.alt"
+                  >
+                    <img
+                      [src]="screenshot.src"
+                      [alt]="screenshot.alt"
+                      loading="lazy"
+                    />
+                  </a>
+                }
+
+              </div>
+            }
+
             <!-- Project Header -->
             <div class="project-header">
 
@@ -29,14 +52,20 @@
               </div>
 
               @if (project.featured) {
-                <span class="featured-badge">
+                <span class="project-badge">
                   Featured Project
+                </span>
+              }
+
+              @if (project.SoloProject) {
+                <span class="project-badge">
+                  Solo Project
                 </span>
               }
 
             </div>
 
-            <!-- Project Information -->
+            <!-- Project Content -->
             <div class="project-content">
 
               <h3>{{ project.title }}</h3>
@@ -74,19 +103,25 @@
 
             </div>
 
-            <!-- Project Links -->
+            <!-- Project Footer -->
             <div class="project-footer">
 
-              <a
-                [href]="project.githubUrl"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="project-link"
-              >
-                <i class="fa-brands fa-github"></i>
-                View Source Code
-                <span>&rarr;</span>
-              </a>
+              <div class="project-repositories">
+
+                @for (repo of project.repositories; track repo.label) {
+                  <a
+                    [href]="repo.url"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    <i class="fa-brands fa-github"></i>
+                    {{ repo.label }}
+                    <span>&rarr;</span>
+                  </a>
+                }
+
+              </div>
 
               @if (project.demoUrl) {
                 <a
@@ -109,7 +144,7 @@
 
     </div>
 
-    <!-- GitHub Link -->
+    <!-- GitHub Footer -->
     <div class="projects-footer">
 
       <p>Want to explore more of my work?</p>

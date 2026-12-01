@@ -12,26 +12,48 @@ export class Projects {
 
   projects = [
 
-    // 1. Expense Tracker
+    // 1. Expense Tracker Frontend
     {
-      title: 'Expense Tracker',
+      title: 'Expense Tracker Frontend',
 
       featured: false,
 
+      SoloProject: true,
+
       icon: 'fa-solid fa-wallet',
 
-      description: `A full-stack expense management application built
-      with Angular and ASP.NET Core. Designed to manage personal
+      description: `Expense management application built
+      with Angular. Designed to manage personal
       finances through expense tracking, budget management,
       interactive dashboards, and real-time notifications.`,
 
+      screenshots: [
+        {
+          src: '/images/projects/expensetracker/Dashboard1.png',
+          alt: 'Expense Tracker dashboard'
+        },
+        {
+          src: '/images/projects/expensetracker/LandingPage.png',
+          alt: 'Expense management landing page'
+        },
+        {
+          src: '/images/projects/expensetracker/Notification1.png',
+          alt: 'Budget management notification'
+        },
+        {
+          src: '/images/projects/expensetracker/RegisterPage.png',
+          alt: 'Register page'
+        },
+        {
+          src: '/images/projects/expensetracker/LandingPagePhone.png',
+          alt: 'Responsive landing page on mobile'
+        }
+      ],
+
       technologies: [
         'Angular',
-        '.NET',
-        'ASP.NET Core',
-        'ASP.NET Core Identity',
-        'Entity Framework Core',
-        'SQL Server',
+        'TypeScript',
+        'RxJS',
         'SignalR',
         'Chart.js',
         'Bootstrap'
@@ -39,23 +61,103 @@ export class Projects {
 
       features: [
         'JWT authentication and automatic token refresh',
-        'Expense CRUD with advanced filtering and pagination',
+        'Advanced filtering, searching, sorting, pagination, and data exporting',
         'Budget management and utilization tracking',
         'Interactive financial dashboards and visualizations',
         'Real-time notifications using SignalR',
-        'Clean Architecture and CQRS with MediatR'
+        'Responsive design for mobile and desktop devices',
+        'Lazy loading'
       ],
 
-      githubUrl: 'https://github.com/SaiyanPi/ExpenseTracker-Frontend',
+      repositories: [
+        {
+          label: 'Source Code',
+          url: 'https://github.com/SaiyanPi/ExpenseTracker-Frontend'
+        }
+      ],
 
       demoUrl: null
     },
 
-    // 2. Multi-Tenant Task Manager
+    // 2. Expense Tracker Backend
+    {
+      title: 'Expense Tracker API',
+
+      featured: false,
+
+      SoloProject: true,
+
+      icon: 'fa-solid fa-plug',
+
+      description: `Enterprise-grade Expense Tracker backend system built ASP.NET
+      Core and Entity Framework Core, designed to handle complex business logic
+      and data management with a strong focus on architecture, security,
+      observability, and maintainability.`,
+
+      screenshots: [
+        {
+          src: '/images/projects/expensetracker/API1.png',
+          alt: 'Expense Tracker API endpoints'
+        },
+        {
+          src: '/images/projects/expensetracker/API2.png',
+          alt: 'Expense Tracker API endpoints'
+        },
+        {
+          src: '/images/projects/expensetracker/API3.png',
+          alt: 'Expense Tracker API endpoints'
+        },
+        {
+          src: '/images/projects/expensetracker/API4.png',
+          alt: 'Expense Tracker API schemas'
+        }
+      ],
+
+      technologies: [
+        'CLEAN Pattern Architecture',
+        'ASP.NET Core',
+        'ASP.NET Core Identity',
+        'EF Core',
+        'SQL Server',
+        'CQRS',
+        'MediatR',
+        'AutoMapper',
+        'SmsGateway',
+        'smtp4dev',
+        'OpenTelemetry',
+        'Serilog',
+        'Swagger',
+      ],
+
+      features: [
+        'RESTful API development',
+        'JWT authentication and automatic token refresh',
+        'Advanced filtering, searching, sorting, pagination, and data exporting',
+        'Budget management and utilization tracking',
+        'Business & technical observability metrics',
+        'Soft delete and restore functionality',
+        'User and entity activity timelines and many more',
+        'SmsGateway integration for sms simulation',
+        'smtp4dev integration for email simulation',
+      ],
+
+      repositories: [
+        {
+          label: 'Source Code',
+          url: 'https://github.com/SaiyanPi/ExpenseTracker-Backend/tree/master/backend'
+        }
+      ],
+
+      demoUrl: null
+    },
+
+    // 3. Multi-Tenant Task Manager
     {
       title: 'Multi-Tenant Task Manager',
 
       featured: false,
+
+      SoloProject: true,
 
       icon: 'fa-solid fa-list-check',
 
@@ -63,16 +165,32 @@ export class Projects {
       that implements multi-tenant architecture, task management,
       project assignment workflows, and real-time notifications.`,
 
+      screenshots: [
+        {
+          src: '/images/projects/multitask/api1.png',
+          alt: 'Task Manager API Swagger endpoints'
+        },
+        {
+          src: '/images/projects/multitask/api2.png',
+          alt: 'Task Manager API Swagger endpoints'
+        },
+        {
+          src: '/images/projects/multitask/schemas.png',
+          alt: 'Task Manager API Swagger schemas'
+        }
+      ],
+
       technologies: [
         'ASP.NET Core',
         'ASP.NET Core Identity',
-        'C#',
         'Entity Framework Core',
         'SQL Server',
+        'AutoMapper',
         'SignalR'
       ],
 
       features: [
+        'RESTful API development',
         'Multi-tenant architecture with tenant resolution',
         'Task and project assignment workflows',
         'Authentication and authorization',
@@ -81,16 +199,23 @@ export class Projects {
         'Real-time notifications using SignalR'
       ],
 
-      githubUrl: 'https://github.com/SaiyanPi/Multi-Tenant-Task-Manager-Server-',
+      repositories: [
+        {
+          label: 'Backend',
+          url: 'https://github.com/SaiyanPi/Multi-Tenant-Task-Manager-Server-/tree/master/MultiTenantTaskManager'
+        }
+      ],
 
       demoUrl: null
     },
 
-    // 3. PonyRacer
+    // 4. PonyRacer
     {
       title: 'PonyRacer',
 
       featured: false,
+
+      SoloProject: true,
 
       icon: 'fa-solid fa-flag-checkered',
 
@@ -98,12 +223,26 @@ export class Projects {
       authenticated users to watch live races, place bets,
       and track their scores through dynamic updates.`,
 
+      screenshots: [
+        {
+          src: '/images/projects/ponyracer/pony1.png',
+          alt: 'PonyRacer list of races'
+        },
+        {
+          src: 'images/projects/ponyracer/race.png',
+          alt: 'Pony race'
+        },
+        {
+          src: 'images/projects/ponyracer/score.png',
+          alt: 'PonyRacer user score history'
+        }
+      ],
+
       technologies: [
         'Angular',
         'TypeScript',
         'RxJS',
-        'Chart.js',
-        'Real-Time Communication'
+        'Chart.js'
       ],
 
       features: [
@@ -111,47 +250,19 @@ export class Projects {
         'Real-time race updates',
         'Betting functionality and outcome tracking',
         'Dynamic score updates',
-        'Score and betting performance visualization'
+        'Score and betting performance visualization',
+        'Internationalization'
       ],
 
-      githubUrl: 'https://github.com/SaiyanPi/Ponyracer',
+      repositories: [
+        {
+          label: 'Source Code',
+          url: 'https://github.com/SaiyanPi/Ponyracer'
+        }
+      ],
 
       demoUrl: null
     },
-
-    // 4. Company Employee API
-    {
-      title: 'Company Employee API',
-
-      featured: false,
-
-      icon: 'fa-solid fa-building',
-
-      description: `A RESTful Web API developed using .NET 6,
-      ASP.NET Core, and Entity Framework Core.
-      Focused on understanding backend architecture,
-      service layers, and repository patterns.`,
-
-      technologies: [
-        '.NET 6',
-        'ASP.NET Core',
-        'Entity Framework Core',
-        'C#',
-        'SQL Server'
-      ],
-
-      features: [
-        'RESTful API development',
-        'Service layer implementation',
-        'Repository pattern',
-        'Entity Framework Core integration',
-        'Structured application architecture'
-      ],
-
-      githubUrl: 'https://github.com/SaiyanPi/Company-Employee-API-',
-
-      demoUrl: null
-    }
 
   ];
 

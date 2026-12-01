@@ -6,6 +6,7 @@ import { Contact } from './contact-me/contact-me';
 import { Projects } from './my-projects/my-projects';
 
 export const routes: Routes = [
+  { path: '', component: Home },
   { path: 'home', component: Home },
   { path: 'aboutMe', component: AboutMe },
   { path: 'techStacks', component: TechStacks },

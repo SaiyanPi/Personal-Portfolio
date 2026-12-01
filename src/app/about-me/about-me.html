@@ -31,6 +31,10 @@
         </p>
 
         <p class="about-description">
+          {{ aboutContent.introduction }}
+        </p>
+
+        <p class="about-description">
           {{ aboutContent.journey }}
         </p>
 
@@ -42,8 +46,17 @@
         <div class="about-details">
 
           @for (detail of aboutContent.details; track detail.label) {
-            <div class="detail-item">
+            <!-- <div class="detail-item">
               <span class="detail-label">{{ detail.label }}</span>
+              <span class="detail-value">{{ detail.value }}</span>
+            </div> -->
+
+            <div class="detail-item">
+              <div class="detail-heading">
+                <i [class]="detail.icon"></i>
+                <span class="detail-label">{{ detail.label }}</span>
+              </div>
+
               <span class="detail-value">{{ detail.value }}</span>
             </div>
           }
@@ -55,8 +68,7 @@
           <a
             [href]="aboutContent.resumeUrl"
             class="btn btn-primary-custom"
-            target="_blank"
-            rel="noopener noreferrer"
+            download="Neerajan-Rai-Resume.pdf"
           >
             Download Resume
             <span class="arrow">&darr;</span>

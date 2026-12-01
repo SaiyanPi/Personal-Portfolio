@@ -12,32 +12,57 @@ export class AboutMe {
 
     image: '/images/profile.png',
 
-    heading: 'Passionate about creating, building and learning.',
+    heading: 'Driven by curiosity, guided by growth.',
 
-    description: `I'm a self-taught Full Stack Developer with a strong
-    interest in building modern web applications using .NET and Angular.`,
+    description: `I'm a self-taught Full Stack Developer with a strong interest in building modern web
+    applications using .NET and Angular.`,
 
-    journey: `Over the past 2.5 years, I've dedicated myself to learning
-    software development, starting from the fundamentals of programming.
-    Along the way, I've worked with C#, TypeScript, JavaScript, ASP.NET Core,
-    Angular, and various other technologies. I've also built projects that
-    helped me turn theoretical knowledge into practical experience.`,
+    introduction: `Originally from Sankhuwasabha in eastern Nepal, I come from a humble background.
+    I hold a Bachelor's degree in Computer Engineering from Purbanchal University, where I was first
+    introduced to programming through C and C++.`,
 
-    philosophy: `I believe becoming a good developer goes beyond knowing
-    programming languages and frameworks. It's about understanding problems,
-    writing maintainable code, continuously learning, and improving the way
-    we approach software development.`,
+    journey: `Over the past 2.5 years, I've focused on learning full-stack software development,
+    gradually building on those fundamentals. Along the way, I've taught myself C#, JavaScript, and
+    TypeScript and explored technologies like ASP.NET Core and Angular. I've also built projects that
+    have helped me apply what I've learned, tackle practical challenges, and develop a better
+    understanding of software development.`,
+
+    philosophy: `I believe becoming a good developer goes beyond knowing programming languages and
+    frameworks. It's about understanding problems, writing maintainable code, learning from mistakes,
+    continuously improving, and finding better ways to approach software development.`,
 
     details: [
-      { label: 'Name', value: 'Neerajan Rai' },
-      { label: 'Role', value: 'Full Stack Developer' },
-      { label: 'Backend', value: '.NET / ASP.NET Core' },
-      { label: 'Frontend', value: 'Angular / TypeScript' },
-      { label: 'Email', value: 'zlamsong6@gmail.com' },
-      { label: 'Phone', value: '9741880481' },
+      { 
+        label: 'Name', 
+        icon: 'fa-solid fa-user',
+        value: 'Neerajan Rai' 
+      },
+      { 
+        label: 'Role', 
+        icon: 'fa-solid fa-briefcase',
+        value: 'Junior Full Stack Developer' 
+      },
+      { 
+        label: 'Backend', 
+        icon: 'fa-solid fa-server',
+        value: '.NET / ASP.NET Core' 
+      },
+      { 
+        label: 'Frontend', 
+        icon: 'fa-solid fa-code',
+        value: 'Angular / TypeScript' 
+      },
+      { 
+        label: 'Email', 
+        icon: 'fa-solid fa-envelope',
+        value: 'zlamsong6@gmail.com' },
+      { 
+        label: 'Phone', 
+        icon: 'fa-solid fa-phone',
+        value: '9741880481' },
     ],
 
-    resumeUrl: 'assets/files/resume.pdf'
+    resumeUrl: '/document/Neerajan-Rai-Resume.pdf'
 
   };
 }

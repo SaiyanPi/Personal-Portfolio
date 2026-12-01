@@ -50,7 +50,7 @@
   height: 100%;
   display: flex;
   flex-direction: column;
-  padding: 30px;
+  padding: 20px;
   background-color: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 14px;
@@ -63,12 +63,47 @@
   box-shadow: 0 10px 25px var(--color-shadow);
 }
 
+/* Screenshot Gallery */
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 135px;
+  gap: 8px;
+  margin-bottom: 25px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.screenshot-item {
+  display: block;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.screenshot-item:first-child {
+  grid-row: span 2;
+}
+
+.screenshot-item img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.screenshot-item:hover img {
+  transform: scale(1.05);
+}
+
 /* Project Header */
 .project-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
 }
 
 .project-icon {
@@ -83,7 +118,7 @@
   font-size: 1.3rem;
 }
 
-.featured-badge {
+.project-badge {
   padding: 6px 12px;
   background-color: var(--color-surface);
   color: var(--color-accent);
@@ -92,6 +127,7 @@
   font-size: 0.75rem;
   font-weight: 600;
 }
+
 
 /* Project Content */
 .project-content {
@@ -135,6 +171,7 @@
   margin-bottom: 25px;
 }
 
+
 .project-features h4 {
   font-size: 0.95rem;
   font-weight: 700;
@@ -172,9 +209,17 @@
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 20px;
+  justify-content: space-between;
+  gap: 15px;
   padding-top: 20px;
   border-top: 1px solid var(--color-border);
+}
+
+.project-repositories {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
 }
 
 .project-link,
@@ -234,8 +279,8 @@
     padding: 75px 0;
   }
 
-  .project-card {
-    padding: 25px;
+  .project-gallery {
+    grid-auto-rows: 120px;
   }
 }
 
@@ -245,14 +290,19 @@
   }
 
   .project-card {
-    padding: 22px;
+    padding: 15px;
   }
 
   .project-content h3 {
     font-size: 1.2rem;
   }
 
+  .project-gallery {
+    grid-auto-rows: 105px;
+    gap: 6px;
+  }
+
   .project-footer {
-    gap: 15px;
+    justify-content: flex-start;
   }
 }
