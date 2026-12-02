@@ -151,7 +151,71 @@ export class Projects {
       demoUrl: null
     },
 
-    // 3. Multi-Tenant Task Manager
+    // 3. Personal Portfolio Website
+    {
+      title: 'Personal Portfolio Website',
+
+      featured: false,
+
+      SoloProject: true,
+
+      icon: 'fa-solid fa-user',
+
+      description: `Portfolio website built with Angular, showcasing my skills, projects, and experience.
+      It features a responsive design, smooth scrolling, and interactive elements to provide an engaging user
+      experience.`,
+
+      screenshots: [
+        {
+          src: '/images/projects/portfolio/home.png',
+          alt: 'Portfolio Website Home'
+        },
+        {
+          src: '/images/projects/portfolio/contact.png',
+          alt: 'Portfolio Website ContactMe'
+        },
+        {
+          src: '/images/projects/portfolio/phoneProjectView.png',
+          alt: 'Portfolio Website phone view'
+        },
+        {
+          src: '/images/projects/portfolio/projects.png',
+          alt: 'Portfolio Website projects'
+        },
+        {
+          src: '/images/projects/portfolio/tech.png',
+          alt: 'Portfolio Website technologies'
+        }
+      ],
+
+      technologies: [
+        'Angular',
+        'TypeScript',
+        'rxjs',
+        'HTML/CSS',
+        'Bootstrap',
+        'Font Awesome'
+      ],
+
+      features: [
+        'Responsive design for mobile and desktop devices',
+        'Smooth scrolling and navigation',
+        'Interactive elements and animations',
+        'Contact form with Web3Forms integration',
+        'Project showcase with screenshots and descriptions'
+      ],
+
+      repositories: [
+        {
+          label: 'Source Code',
+          url: 'https://github.com/SaiyanPi/Personal-Portfolio'
+        }
+      ],
+
+      demoUrl: 'https://personal-portfolio-eta-liard-65.vercel.app/home'
+    },
+
+    // 4. Multi-Tenant Task Manager
     {
       title: 'Multi-Tenant Task Manager',
 
@@ -201,7 +265,7 @@ export class Projects {
 
       repositories: [
         {
-          label: 'Backend',
+          label: 'Source Code',
           url: 'https://github.com/SaiyanPi/Multi-Tenant-Task-Manager-Server-/tree/master/MultiTenantTaskManager'
         }
       ],
@@ -209,7 +273,7 @@ export class Projects {
       demoUrl: null
     },
 
-    // 4. PonyRacer
+    // 5. PonyRacer
     {
       title: 'PonyRacer',
 

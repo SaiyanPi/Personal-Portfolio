@@ -2,9 +2,7 @@
 @import 'bootstrap/dist/css/bootstrap.css';
 @import '@fortawesome/fontawesome-free/css/all.css';
 
-/* =========================
-   Global Design Tokens
-========================= */
+/* --- Global Design Tokens --- */
 
 :root {
   /* Backgrounds */
@@ -28,9 +26,7 @@
   --font-primary: 'Inter', sans-serif;
 }
 
-/* =========================
-   Global Styles
-========================= */
+/* Global Styles */
 
 html {
   scroll-behavior: smooth;
@@ -41,4 +37,69 @@ body {
   background-color: var(--color-background);
   color: var(--color-text-primary);
   font-family: var(--font-primary);
+}
+
+
+/* --- Common styles for all sections --- */
+
+/* Section Heading */
+.section-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-subtitle {
+  display: inline-block;
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.section-heading h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin-bottom: 12px;
+}
+
+.section-heading h2 span {
+  color: var(--color-accent);
+}
+
+.section-heading p {
+  color: var(--color-text-secondary);
+  font-size: 1rem;
+
+}
+
+
+/* --- common buttons --- */
+.btn-primary-custom {
+  background-color: var(--color-accent);
+  color: #ffffff;
+  border: 1px solid var(--color-accent);
+
+  padding: 11px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: #1D4ED8;
+  border-color: #1D4ED8;
+  color: #ffffff;
+
+  transform: translateY(-2px);
+}
+
+
+/* --- Common Responsive Typography --- */
+
+@media (max-width: 576px) {
+  .section-heading h2 {
+    font-size: 2rem;
+  }
 }
