@@ -85,49 +85,46 @@
 
           <h3>Send me a message</h3>
 
-          <form (submit)="onSubmit($event)">
+          <form [formRoot]="credentials" novalidate>
 
-            <div class="row g-3">
+            <!-- Name -->
+            <div class="col-md-6">
+              <label for="name" class="form-label">Your Name</label>
 
-              <!-- Name -->
-              <div class="col-md-6">
-                <label for="name" class="form-label">Your Name</label>
+              <input
+                type="text"
+                id="name"
+                class="form-control"
+                placeholder="Enter your name"
+                autocomplete="name"
+                [formField]="credentials.name"
+              />
+            </div>
 
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  class="form-control"
-                  placeholder="Enter your name"
-                  required
-                />
-              </div>
+            <!-- Email -->
+            <div class="col-md-6">
+              <label for="email" class="form-label">Your Email</label>
 
-              <!-- Email -->
-              <div class="col-md-6">
-                <label for="email" class="form-label">Your Email</label>
+              <input
+                type="email"
+                id="email"
+                class="form-control"
+                placeholder="Enter your email"
+                autocomplete="email"
+                [formField]="credentials.email"
+              />
+            </div>
 
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  class="form-control"
-                  placeholder="Enter your email"
-                  required
-                />
-              </div>
-
-              <!-- Subject -->
+            <!-- Subject -->
               <div class="col-12">
                 <label for="subject" class="form-label">Subject</label>
 
                 <input
                   type="text"
                   id="subject"
-                  name="subject"
                   class="form-control"
                   placeholder="What is this regarding?"
-                  required
+                  [formField]="credentials.subject"
                 />
               </div>
 
@@ -137,26 +134,44 @@
 
                 <textarea
                   id="message"
-                  name="message"
                   class="form-control"
                   rows="5"
                   placeholder="Write your message here..."
-                  required
+                  [formField]="credentials.message"
                 ></textarea>
               </div>
+
+              <!-- Submission Feedback -->
+              @if (submissionMessage()) {
+                <div
+                  class="alert"
+                  [class.alert-success]="submissionSuccess()"
+                  [class.alert-danger]="!submissionSuccess()"
+                  role="alert"
+                >
+                  {{ submissionMessage() }}
+                </div>
+              }
 
               <!-- Submit -->
               <div class="col-12">
                 <button
                   type="submit"
                   class="btn btn-primary-custom"
+                  [disabled]="isSending()"
                 >
-                  Send Message
-                  <span class="arrow">&rarr;</span>
+                  @if (isSending()) {
+                    <span
+                      class="spinner-border spinner-border-sm me-2"
+                      aria-hidden="true"
+                    ></span>
+                    Sending...
+                  } @else {
+                    Send Message
+                    <span class="arrow">&rarr;</span>
+                  }
                 </button>
               </div>
-
-            </div>
 
           </form>
 

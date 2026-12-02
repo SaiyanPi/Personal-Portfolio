@@ -58,9 +58,15 @@
 
 .angular-badge {
   display: inline-block;
-  background-color:rgb(244, 58, 101);
-  color: #ffffff;
 
+  background: linear-gradient(
+    120deg,
+    #ff1744 0%,
+    #e91e9b 45%,
+    #9c27f0 100%
+  );
+
+  color: #ffffff;
   font-size: 12px;
   font-weight: 600;
 
