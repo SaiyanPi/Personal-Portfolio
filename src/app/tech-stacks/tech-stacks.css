@@ -1,7 +1,5 @@
 .tech-stack-section {
   min-height: calc(100vh - 65px);
-  display: flex;
-  align-items: center;
 
   background: linear-gradient(
     110deg,
